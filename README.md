@@ -73,3 +73,4 @@ Freelancer or agency on Upwork and not getting the replies you should? Let's tal
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pankaj%20Chudasama-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pankaj-chudasama-284577341/)
 [![Website](https://img.shields.io/badge/Website-upgrowthdesk.com-14A800)](https://upgrowthdesk.com)
 [![Email](https://img.shields.io/badge/Email-team%40upgrowthdesk.com-D14836?logo=gmail&logoColor=white)](mailto:team@upgrowthdesk.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20with%20me-25D366?logo=whatsapp&logoColor=white)](https://wa.me/917211156070)
