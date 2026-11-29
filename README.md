@@ -24,7 +24,7 @@ Tech niches I bid for: WordPress & WooCommerce · Next.js & Node.js · PHP & Lar
 ### 💼 Experience
 
 **Freelance Upwork Consultant – Self-employed**  
-*Present · Remote*  
+*2021 – Present · Remote*  
 Manage Upwork profiles and bidding for independent developers and specialists across Next.js & Node.js, WordPress & PHP, and Amazon PPC: job selection, client-focused proposals, follow-ups and client communication.
 
 **Upwork Growth Expert – Up Growth Desk (UGD)**  
