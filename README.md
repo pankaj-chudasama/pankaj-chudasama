@@ -59,13 +59,6 @@ Forked here so I can learn from and build on them (credit to the original author
 
 ---
 
-### 📊 GitHub stats
-
-![Pankaj's GitHub stats](https://github-readme-stats.vercel.app/api?username=pankaj-chudasama&show_icons=true&hide_border=true)
-![GitHub streak](https://streak-stats.demolab.com?user=pankaj-chudasama&hide_border=true)
-
----
-
 ### 🤝 Let's work together
 
 Freelancer or agency on Upwork and not getting the replies you should? Let's talk.
