@@ -23,17 +23,21 @@ Tech niches I bid for: WordPress & WooCommerce · Next.js & Node.js · PHP & Lar
 
 ### 💼 Experience
 
-**Upwork Growth Expert – Up Growth Desk (UGD)**
-*Jun 2021 – Present · Remote*
+**Freelance Upwork Consultant – Self-employed**  
+*Present · Remote*  
+Manage Upwork profiles and bidding for independent developers and specialists across Next.js & Node.js, WordPress & PHP, and Amazon PPC: job selection, client-focused proposals, follow-ups and client communication.
+
+**Upwork Growth Expert – Up Growth Desk (UGD)**  
+*Jun 2021 – Present · Remote*  
 Set up, managed and improved Upwork accounts for freelancers and small agencies. Built proposal structures that sound natural, guided bidding to cut wasted Connects, and helped accounts move from inconsistent replies to steady conversations.
 
-**Upwork Account Growth Manager / Business Development Manager – A618labs**
-*Jan 2024 – Jun 2026 · Ahmedabad*
-Ran daily Upwork activity: positioning, bidding, proposal writing and review, client chats and discovery calls, pricing and contract closing.
+**Upwork Account Growth Manager / Business Development Manager – A618labs**  
+*Jan 2024 – Jun 2026 · Ahmedabad*  
+Ran daily Upwork activity: positioning, bidding, proposal writing and review, client chats and discovery calls, pricing and contract closing.  
 ➡️ **Improved qualified lead flow by 40% within three months** through better positioning and targeting.
 
-**Business Development Executive – Gridworks Tech Pvt. Ltd.**
-*Jun 2021 – May 2023 · Remote*
+**Business Development Executive – Gridworks Tech Pvt. Ltd.**  
+*Jun 2021 – May 2023 · Remote*  
 Started my career on Upwork client acquisition: shortlisting jobs, writing proposals, follow-ups and supporting senior team members on discovery calls.
 
 ---
